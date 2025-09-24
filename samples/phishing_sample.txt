@@ -1,0 +1,22 @@
+Subject: Important: Verify Your Account Immediately
+From: PayPal Support <support@paypal.com>
+To: victim@example.com
+Date: Mon, 22 Sep 2025 08:13:10 +0000
+
+----- EMAIL BODY (plain text) -----
+
+Dear PayPal Customer,
+
+We noticed unusual activity on your PayPal account. For your security, we have temporarily limited some features.
+Please verify your account to restore full access: https://paypal.com/login
+
+If you do not verify within 24 hours, your account will be permanently suspended.
+
+Sincerely,
+PayPal Security Team
+
+----- NOTES -----
+- Displayed link text: https://paypal.com/login
+- Actual link (in HTML): http://fake-login.ru/paypal
+- Headers include Authentication-Results showing SPF/DKIM/DMARC failures.
+- Claim: sender is support@paypal.com but Return-Path and Received indicate mal1cious-domain.com / malicious-server.ru.

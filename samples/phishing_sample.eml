@@ -1,0 +1,42 @@
+Return-Path: <randomuser@mal1cious-domain.com>
+Received: from unknown (HELO mail.malicious-server.ru) (203.0.113.45)
+    by mx.example.com with SMTP; 22 Sep 2025 08:15:30 +0000
+Authentication-Results: mx.example.com; spf=fail (mail from mal1cious-domain.com)
+    dkim=fail (signature missing) header.d=none; dmarc=fail action=none
+From: "PayPal Support" <support@paypal.com>
+To: victim@example.com
+Subject: Important: Verify Your Account Immediately
+Date: Mon, 22 Sep 2025 08:13:10 +0000
+Message-ID: <20250922081310.12345@mail.malicious-server.ru>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_Part_123456_78901234.1590000000000"
+
+------=_Part_123456_78901234.1590000000000
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 7bit
+
+Dear PayPal Customer,
+
+We noticed unusual activity on your PayPal account. For your security, we have temporarily limited some features.
+Please verify your account to restore full access: https://paypal.com/login
+
+If you do not verify within 24 hours, your account will be permanently suspended.
+
+Sincerely,
+PayPal Security Team
+
+------=_Part_123456_78901234.1590000000000
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body>
+    <p>Dear <b>PayPal Customer</b>,</p>
+    <p>We noticed unusual activity on your PayPal account. For your security, we have temporarily limited some features.</p>
+    <p><a href="http://fake-login.ru/paypal" target="_blank">Click here to verify your account</a></p>
+    <p><i>If you do not verify within <b>24 hours</b>, your account will be permanently suspended.</i></p>
+    <p>Sincerely,<br/>PayPal Security Team</p>
+  </body>
+</html>
+
+------=_Part_123456_78901234.1590000000000--
